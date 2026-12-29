@@ -128,3 +128,4 @@ This repository has MIT licence
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 This project was under the supervision of DR.Emam Fathi Mohamed in the arab academy for science technology and maritime university
+> Ghi chú: Dự án được fork về để học tập và tham khảo.
